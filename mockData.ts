@@ -1,0 +1,58 @@
+import { Event } from '@/types/index';
+
+export const mockEvents: Event[] = [
+  {
+    id: 1,
+    title: 'Tech Conference 2025',
+    description: 'Ежегодная конференция по искусственному интеллекту и машинному обучению',
+    date: '2025-05-15T10:00:00Z',
+    category: 'Conference',
+    status: 'Planned',
+    isFavorite: false,
+  },
+  {
+    id: 2,
+    title: 'Team Meetup',
+    description: 'Ежемесячная встреча команды',
+    date: '2025-04-30T14:00:00Z',
+    category: 'Meeting',
+    status: 'Planned',
+    isFavorite: false,
+  },
+  {
+    id: 3,
+    title: 'React Webinar',
+    description: 'Вебинар по новым возможностям React 19',
+    date: '2025-06-01T18:00:00Z',
+    category: 'Webinar',
+    status: 'Planned',
+    isFavorite: true,
+  },
+  {
+    id: 4,
+    title: 'Design Review',
+    description: 'Обсуждение дизайна нового продукта',
+    date: '2025-03-10T11:00:00Z',
+    category: 'Meeting',
+    status: 'Completed',
+    isFavorite: false,
+  },
+  {
+    id: 5,
+    title: 'Next.js Summit',
+    description: 'Конференция по экосистеме Next.js и Vercel',
+    date: '2025-07-20T09:00:00Z',
+    category: 'Conference',
+    status: 'Planned',
+    isFavorite: true,
+  },
+  {
+    id: 6,
+    title: 'TypeScript Deep Dive',
+    description: 'Продвинутый вебинар по TypeScript — дженерики, утилитарные типы',
+    date: '2025-04-10T16:00:00Z',
+    category: 'Webinar',
+    status: 'Completed',
+    isFavorite: false,
+  },
+];
